@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int N;
+    int first = 0;
+    int second = 1;
+    int next;
+
+    cout << "Enter number of terms: ";
+    cin >> N;
+
+    for (int i = 1; i <= N; i++) {
+        cout << first << " ";
+
+        next = first + second;
+        first = second;
+        second = next;
+    }
+
+    return 0;
+}
